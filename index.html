@@ -29,9 +29,15 @@
 <section id="modes">
 <div class="tag">Game modes</div><h2>Choose your <span>race.</span></h2>
 <div class="cards">
-<article><img src="assets/CaldraRear.webp" alt="Ravexori Caldra on the starting grid" loading="lazy"><h3>Circuit race</h3><p>Pick a gap in the pack and fight six rivals for the flag.</p></article>
-<article><img src="assets/AuvexTurn.webp" alt="Cockpit view of the Oryndavo Auvex with its nautilus steering wheel badge" loading="lazy"><h3>Time attack</h3><p>Brake later, carry speed through the bend and shave seconds off your lap.</p></article>
-<article><img src="assets/SovaFront.webp" alt="Green Vantyrek Sova with its mantis badge" loading="lazy"><h3>Free drive</h3><p>Leave the clock behind. Explore the infield and practise your brake drifts.</p></article>
+<article>
+<button aria-label="View Circuit race screenshots" aria-haspopup="dialog"><img src="assets/Seven-Car-Battle.webp" alt="Green Sova boosting past a blue rival in a seven-car race" loading="lazy"></button>
+<h3>Circuit race</h3><p>Pick a gap in the pack and fight six rivals for the flag.</p></article>
+<article>
+<button aria-label="View Time attack screenshots" aria-haspopup="dialog"><img src="assets/Jump.webp" alt="Red Torqen cresting a jump at 148 km/h on a timed lap" loading="lazy"></button>
+<h3>Time attack</h3><p>Brake later, carry speed through the bend and shave seconds off your lap.</p></article>
+<article>
+<button aria-label="View Free drive screenshot" aria-haspopup="dialog"><img src="assets/High-Speed-Rollover.webp" alt="Red Torqen rolling onto its side by the open infield" loading="lazy"></button>
+<h3>Free drive</h3><p>Leave the clock behind. Explore the infield and practise your brake drifts.</p></article>
 </div></section>
 <section id="garage">
 <div class="tag">The garage</div><h2>Ten cars. <span>Your pick.</span></h2>
@@ -44,4 +50,9 @@
 </main>
 <footer><a class="logo" href="index.html" aria-label="RaceFly home"><i></i>RACE<span>FLY</span></a><a href="privacy.html">Privacy policy</a><a href="assets/RaceFly-Cinematic-Credits.txt">Trailer credits</a><a href="#home">Back to top ↑</a></footer>
 <dialog aria-label="RaceFly cinematic trailer"><button aria-label="Close trailer">×</button><video controls playsinline preload="none" src="assets/RaceFly-Cinematic.mp4"></video></dialog>
+<dialog id="gameplay" aria-label="Gameplay screenshots">
+<img alt="">
+<div><button aria-label="Previous screenshot">←</button><output></output><button aria-label="Next screenshot">→</button>
+<button aria-label="Close screenshots" autofocus>×</button></div>
+</dialog>
 </body></html>

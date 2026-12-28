@@ -22,6 +22,42 @@ if (menu) {
   };
   trailer.onclose = () => video.pause();
 
+  const gallery = $('#gameplay');
+  const [previous, next, close] = gallery.querySelectorAll('button');
+  const cards = [...document.querySelectorAll('.cards button')];
+  const covers = cards.map(button => button.querySelector('img'));
+  const shots = [
+    covers[0],
+    {src:'assets/Airborne-Nitro.webp', alt:'Caldra jumping past a rival at 208 km/h with nitro active'},
+    {src:'assets/Cockpit-Overtake.webp', alt:'Cockpit view between two rivals on the coastal straight'},
+    covers[1],
+    {src:'assets/Guardrail-Break.webp', alt:'Green Sova breaking through the guardrail above the sea'},
+    covers[2]
+  ];
+  let currentShot = 0;
+  function showShot(index) {
+    currentShot = (index + shots.length) % shots.length;
+    const {src, alt} = shots[currentShot];
+    Object.assign(gallery.querySelector('img'), {src, alt});
+    gallery.querySelector('output').value = (currentShot + 1) + ' / ' + shots.length;
+  }
+  cards.forEach((button, i) => {
+    button.onclick = () => {
+      showShot(shots.indexOf(covers[i]));
+      gallery.showModal();
+    };
+  });
+  previous.onclick = () => showShot(currentShot - 1);
+  next.onclick = () => showShot(currentShot + 1);
+  close.onclick = () => gallery.close();
+  gallery.onkeydown = event => {
+    if (event.key === 'ArrowLeft') previous.click();
+    if (event.key === 'ArrowRight') next.click();
+  };
+  gallery.onclick = event => {
+    if (event.target === gallery) gallery.close();
+  };
+
   function carousel(selector, items, render) {
     let index = 0;
     $(selector).querySelectorAll('button').forEach((button, i) => {
