@@ -1,0 +1,69 @@
+RACEFLY | JANUARY 2027
+Cinematic trailer, 20 seconds
+
+Nexumbyte X Shahid X GPT 6.3 Astra
+
+Music
+X-COOL! INSTRUMENTAL (ULTRA SLOWED)
+Supplied by the project owner. Excerpts were cut, crossfaded and mixed for this trailer.
+Music rights remain with the respective rights holders.
+
+Visuals
+The race, drifts, jump and barrier impact were staged for the trailer using RaceFly
+assets with custom animation, scenery, camera work, lighting and colour grading.
+
+Nissan GTR 2018 by Tanvir.Ahmed
+https://sketchfab.com/Tanvir.Ahmed
+https://sketchfab.com/3d-models/nissan-gtr-2018-e595ef868dd94f77b83c332f9d5c6f5d
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+RaceFly adapts the source mesh for the player car and replay. Changes include scale, orientation, mesh simplification, removal of the display floor, separate cockpit geometry with animated steering and gauges, a reduced shadow model, replacement wheel and brake geometry, new surface materials, orange paint, lights and a RaceFly plate. The original creator and manufacturer do not endorse RaceFly.
+
+Poly Haven assets under CC0 1.0
+https://polyhaven.com/license
+Pine Tree 01 by Rob Tuytel and Rico Cilliers
+Coastal Cliff 02 and Asphalt 02 by Rob Tuytel
+Concrete Wall 004 by Dario Barresi and Charlotte Baglioni
+Kloofendal 48d Partly Cloudy Pure Sky by Greg Zaal and Jarod Guest
+
+Garage model adaptations, Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+Ford Mustang GT 2019 by broawz.n.nove
+https://sketchfab.com/3d-models/5b737fd21a5f432080ee32b12cf26a37
+Ford Mustang ROUSH 2019 - Stage 3 by _the.render.box_ (cabin)
+https://sketchfab.com/3d-models/c3be292e50774be98bac9de749579d80
+Bmw-m4 by lukas.ohmer
+https://sketchfab.com/3d-models/f0573c2e219f4b37b0df10f23c3f2e82
+Mercedes-AMG GT Black Series 2021 by GY4N Models
+https://sketchfab.com/3d-models/20db8f28297044ecb864c2e9e9dc19ad
+Porsche 911 GT3 by ChevroletSS
+https://sketchfab.com/3d-models/78d5c47ab2554c2592b7e499179a0792
+Via Objaverse. Adaptations include mesh simplification, coordinate and scale changes,
+repaint, replacement materials, gauges, mirrors, driver, wheel rig and lighting.
+Trademarks belong to their respective owners. Unofficial interpretations.
+
+
+Sound design
+RaceFly engine samples were repitched, layered and panned to follow the cars.
+Engine recordings are approximate matches. Tyre, wind and impact effects were
+synthesized for the trailer.
+
+Original recordings from Freesound under Creative Commons Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+mercedes benz c43 AMG exhaust rev slow rear by jerry.berumen
+https://freesound.org/people/jerry.berumen/sounds/772801
+
+ford mustang v8 rear 2.wav by pastori666
+https://freesound.org/people/pastori666/sounds/384058
+
+BMWM3_01.wav by ikbenraar
+https://freesound.org/people/ikbenraar/sounds/415276
+
+vehicle car porsche 911 revving engine motor boxer by jerry.berumen
+https://freesound.org/people/jerry.berumen/sounds/772802
+
+ford mustang v8 rear 4.wav by pastori666
+https://freesound.org/people/pastori666/sounds/384056
+

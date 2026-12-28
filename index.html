@@ -1,14 +1,47 @@
-<!DOCTYPE html>
+﻿<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+<title>RaceFly | Coastal racing for Android</title>
+<meta name="description" content="Race the coastal circuit, beat your best lap and upgrade ten cars in RaceFly. Watch the cinematic trailer and explore the garage.">
 </head>
-
-<body>
-    <h1>Comming Soon !!</h1>
-</body>
-
-</html>
+<body id="home">
+<header><a class="logo" href="index.html" aria-label="RaceFly home"><i></i>RACE<span>FLY</span></a>
+<button id="menu" aria-expanded="false" aria-controls="nav">Menu ☰</button>
+<nav id="nav"><a href="#home">Home</a><a href="#modes">Game modes</a><a href="#garage">Garage</a><a href="privacy.html">Privacy policy</a></nav>
+<a class="contact" href="#contact">Contact <b>↗</b></a></header>
+<main>
+<section class="hero">
+<img id="scene" src="assets/TorqenFront.webp" alt="Red Drevakro Torqen with its wild boar badge on the starting grid" fetchpriority="high">
+<div class="intro">
+<div class="tag">Android racing game</div>
+<h1>Own the<br><span>road.</span></h1>
+<p>Race the coastline. Throw your car into a drift. Find the perfect line and beat your best lap.</p>
+<div class="actions"><button id="play"><svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path fill="currentColor" d="M3 1L17 9 3 17Z"/></svg>Watch trailer</button>
+<div class="store"><svg width="27" height="31" viewBox="0 0 27 31" aria-hidden="true"><path fill="#40baff" d="M0 1L15 15.5 0 30Z"/><path fill="#40df83" d="M1 0L20 11 15 16Z"/><path fill="#ff4856" d="M1 31L20 20 15 15Z"/><path fill="#ffc638" d="M15 15.5L20 11 27 15.5 20 20Z"/></svg><div><small>Coming January 2027</small>Google Play</div></div>
+</div></div>
+<div class="rail"><a href="#modes">↓ &nbsp; Scroll to explore</a><div class="slides"><strong id="current" aria-live="polite">01</strong><div class="track"></div>03<button aria-label="Previous scene">←</button><button aria-label="Next scene">→</button></div></div>
+</section>
+<section id="modes">
+<div class="tag">Game modes</div><h2>Choose your <span>race.</span></h2>
+<div class="cards">
+<article><img src="assets/CaldraRear.webp" alt="Ravexori Caldra on the starting grid" loading="lazy"><h3>Circuit race</h3><p>Pick a gap in the pack and fight six rivals for the flag.</p></article>
+<article><img src="assets/AuvexTurn.webp" alt="Cockpit view of the Oryndavo Auvex with its nautilus steering wheel badge" loading="lazy"><h3>Time attack</h3><p>Brake later, carry speed through the bend and shave seconds off your lap.</p></article>
+<article><img src="assets/SovaFront.webp" alt="Green Vantyrek Sova with its mantis badge" loading="lazy"><h3>Free drive</h3><p>Leave the clock behind. Explore the infield and practise your brake drifts.</p></article>
+</div></section>
+<section id="garage">
+<div class="tag">The garage</div><h2>Ten cars. <span>Your pick.</span></h2>
+<p>Start with the Torqen and earn coins to unlock the rest. Tune the engine, tyres, brakes, gearbox, nitro and aero.</p>
+<div class="viewer"><img id="car" loading="lazy" src="assets/TorqenFront.webp" alt="Drevakro Torqen front view">
+<button aria-label="Previous car">←</button><button aria-label="Next car">→</button></div>
+<div class="caption"><h3 aria-live="polite" id="name">Drevakro Torqen</h3><div id="views"><button aria-pressed="true">Front</button><button aria-pressed="false">Rear</button><button aria-pressed="false">Cockpit</button></div></div>
+</section>
+<section id="contact"><div class="tag">Contact</div><h2>Get in <span>touch.</span></h2><p>Questions, feedback or a bug to report? Email the RaceFly team.</p><a href="mailto:rewardplusofficial@gmail.com">rewardplusofficial@gmail.com</a> ↗</section>
+</main>
+<footer><a class="logo" href="index.html" aria-label="RaceFly home"><i></i>RACE<span>FLY</span></a><a href="privacy.html">Privacy policy</a><a href="assets/RaceFly-Cinematic-Credits.txt">Trailer credits</a><a href="#home">Back to top ↑</a></footer>
+<dialog aria-label="RaceFly cinematic trailer"><button aria-label="Close trailer">×</button><video controls playsinline preload="none" src="assets/RaceFly-Cinematic.mp4"></video></dialog>
+</body></html>
