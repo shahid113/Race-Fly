@@ -32,7 +32,9 @@ if (menu) {
     {src:'assets/Cockpit-Overtake.webp', alt:'Cockpit view between two rivals on the coastal straight'},
     covers[1],
     {src:'assets/Guardrail-Break.webp', alt:'Green Sova breaking through the guardrail above the sea'},
-    covers[2]
+    covers[2],
+    {src:'assets/VictoryResult.png', alt:'Race results and the victory reward'},
+    {src:'assets/RewardsPanel.png', alt:'Daily streak and challenge rewards'}
   ];
   let currentShot = 0;
   function showShot(index) {
@@ -67,12 +69,18 @@ if (menu) {
       };
     });
   }
-  carousel('.slides', [
-    ['TorqenFront', $('#scene').alt],
-    ['VeylFront', 'White Orvesqir Veyl with its crystal badge'],
-    ['KestFront', 'Yellow Talsryx Kest with its kingfisher badge']
-  ], ([file, description], index) => {
-    $('#scene').src = 'assets/' + file + '.webp';
+  const scenes = [
+    ['Torqen', $('#scene').alt, 'Drevakro Torqen'],
+    ['Veyl', 'White Veyl with its crystal badge', 'Orvesqir Veyl'],
+    ['Kest', 'Yellow Kest with its kingfisher badge', 'Talsryx Kest']
+  ];
+  carousel('.slides', scenes, ([file, description, model], index) => {
+    $('.stage').dataset.frame = index;
+    const photo = 'assets/' + file + 'Front';
+    $('#scene').srcset = photo + '.webp 1280w, ' + photo + '.png 2400w';
+    $('#scene').src = photo + '.webp';
+    $('.slides .badge').src = 'assets/badges/' + file + '.png';
+    $('#model').textContent = model;
     $('#scene').alt = description;
     $('#current').textContent = '0' + (index + 1);
     $('.track').style.setProperty('--x', index * 100 + '%');
@@ -86,6 +94,7 @@ if (menu) {
     const model = selected.split(' ')[1];
     $('#car').src = 'assets/' + model + (angle === 'Cockpit' ? 'Hub' : angle) + '.webp';
     $('#car').alt = selected + ' ' + angle + ' view';
+    $('.identity .badge').src = 'assets/badges/' + model + '.png';
     $('#name').textContent = selected;
   }
   carousel('.viewer', cars, name => {
